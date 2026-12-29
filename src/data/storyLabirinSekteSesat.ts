@@ -6,7 +6,7 @@ export const labirinSekteStory: Story = {
   author: 'Xplora Studio',
   coverImage: '/src/assets/images/labirin_sekte_cover_1785876629436.jpg',
   synopsis:
-    'Clara terbangun di Kuil Penyerahan, markas sekte megah yang menyandera adiknya, Lisa. Di tengah gaun sutra transparan, ritual ghaib, dan manipulasi gairah, Clara harus memilih antara mempertahankan kehormatan atau pasrah menyamar demi mencuri kunci kebebasan.',
+    'Clara terbangun di sebuah tempat misterius; Kuil Penyerahan, markas sekte megah yang menyandera adiknya, Lisa. Di pusaran ritual ghaib, dan manipulasi gairah, Clara harus memilih antara mempertahankan kehormatan atau pasrah menyamar demi mencuri kunci kebebasan.',
   category: 'Thriller',
   ageRating: '18+',
   isInteractive: true,
@@ -22,17 +22,17 @@ export const labirinSekteStory: Story = {
       title: 'Bab 1: Terjebak Dalam Kemegahan Terlarang',
       chapterNumber: 1,
       content: [
-        'Kepalaku berdenyut hebat, seolah ada godam yang dihantamkan bertubi-tubi ke pelipisku. Perlahan aku membuka mata, disambut oleh langit-langit berukir megah dengan lampu kristal yang memancarkan cahaya keemasan yang hangat.',
-        'Aku terbaring di atas ranjang king-size beralaskan sprei sutra yang sangat lembut—sebegitu lembutnya hingga terasa asing dan memicu rasa waspada di sekujur tubuhku. Ingatan terakhirku berputar cepat dan liar: jejak rahasia yang kutinggal di luar kota, petunjuk tentang hilangnya adikku, Lisa, dua bulan lalu, hingga sebuah sekapan mendadak dari arah belakang yang membuat semuanya menjadi gelap.',
+        'Kepalaku berdenyut hebat, seolah ada kayu kasar yang dihantamkan bertubi-tubi ke pelipisku. Perlahan aku membuka mata, disambut oleh langit-langit berukir megah dengan lampu kristal yang memancarkan cahaya keemasan yang hangat.',
+        'Aku terbaring di atas ranjang king-size beralaskan sprei sutra yang sangat lembut—sebegitu lembutnya hingga terasa asing dan memicu rasa waspada di sekujur tubuhku. Aku terbangun dengan terbalut. lingerie yang sangat seksi dan menggoda. Ingatan terakhirku berputar cepat: petunjuk tentang hilangnya adikku, Lisa, dua bulan lalu, hingga sebuah sekapan mendadak dari arah belakang yang membuat semuanya menjadi gelap.',
         '"Akhirnya kamu bangun juga, Sayang," sebuah suara lembut namun dingin memecah keheningan.',
-        'Aku tersentak dan langsung terduduk, menarik selimut untuk menutupi dadaku. Di ambang pintu berdiri seorang wanita bergaun pelayan ketat bertali tipis yang memamerkan lekuk tubuhnya. Namanya Amanda. Matanya menatapku dengan campuran rasa kasihan dan peringatan yang amat sangat. Di tangannya, ia membawa sehelai lingerie sutra tipis berwarna merah marun yang hampir transparan.',
+        'Aku tersentak dan langsung terduduk, menarik selimut untuk menutupi dadaku. Di ambang pintu berdiri seorang wanita bergaun pelayan ketat ketat dan seksi bertali tipis yang memamerkan lekuk tubuhnya. Namanya Amanda. Matanya menatapku dengan campuran rasa kasihan dan peringatan yang amat sangat.',
         '"Di mana aku? Di mana Lisa?!" seruku dengan suara parau. Jantungku berdegup kencang, menghantam rongga dadaku tanpa ampun.',
-        'Amanda berjalan mendekat tanpa suara, meletakkan gaun tipis itu di tepi ranjang. Ia menunduk, meremas bahuku dengan jemarinya yang dingin.',
+        'Amanda berjalan mendekat tanpa suara, ia menunduk, meremas bahuku dengan jemarinya yang dingin.',
         '"Dengar baik-baik, Clara. Jika kamu ingin menyusul adikmu dan tetap bernapas di tempat ini, buang jauh-jauh sikap membangkangmu," bisiknya tajam, matanya menatap lurus ke dalam mataku. "Lisa masih hidup. Tapi jiwanya... jiwanya mulai terkikis habis di bawah naungan tempat ini. Tempat ini adalah Kuil Penyerahan. Di sini, kepatuhan adalah satu-satunya hukum, dan kepasrahan adalah jalan keselamatanmu."',
         'Ia menarik tanganku, memaksaku berdiri dan menyeretku perlahan menuju jendela kaca berukuran raksasa di ujung ruangan. Ketika tirai beludru dibuka, mataku terbelalak menyaksikan pemandangan di luar. Kompleks mansion neoklasik yang luar biasa luas terhampar di bawah langit remang.',
         'Puluhan—bahkan ratusan—orang berjubah putih berjalan berbaris rapi bak semut yang terorganisir, bergerak menuju sebuah bangunan kubah raksasa di tengah halaman. Musik instrumen berirama ghaib dan hipnotis terdengar samar-samar, menembus kaca tebal dan menggetarkan dadaku.',
         '"Lihat mereka," gumam Amanda di samping telingaku, napas panasnya menerpa leherku. "Mereka semua telah menyerahkan hak atas tubuh dan pikiran mereka. Ingat pesanku, Clara: di tempat ini, erangan palsu jauh lebih baik dan menyelamatkanmu daripada jeritan kesakitan. Jangan coba-coba melawan jika kamu tidak ingin hancur sebelum sempat melihat adikmu lagi."',
-        'Pandanganku terpaku pada kerumunan berjubah di bawah sana, membiarkan jemari Amanda bergerak lincah melucuti pakaian lamaku dan menggantinya dengan lingerie tipis yang mengekspos hampir seluruh bagian sensitif tubuhku. Kulitku merinding hebat saat udara dingin menyengat pori-pori, namun di dalam dada, api tekadku menyala hebat. Aku harus bertahan, tak peduli serendah apa aku harus meluruh di tempat ini.'
+        'Pandanganku terpaku pada kerumunan berjubah di bawah sana. Kulitku merinding hebat saat udara dingin menyengat pori-pori, namun di dalam dada, api tekadku menyala hebat. Aku harus bertahan, tak peduli serendah apa aku harus meluruh di tempat ini.'
       ],
       choices: [
         {
@@ -99,7 +99,7 @@ export const labirinSekteStory: Story = {
         'Suasana aula seketika menjadi sepi dan mencekam. Pria bertopeng serigala itu berdiri membeku sebelum erangan murka keluar dari tenggorokannya. CTARRR! Cambuk kulit di tangan Penjaga melayang, melipat dan menghantam lantai marmer persis beberapa inci di depan kakiku, meledakkan suara nyaring yang membuatku meloncat ketakutan.',
         '"Seret dia ke ruang tayang!" perintahnya dingin.',
         'Dua penjaga berbadan tegap menyergap kedua tanganku, menarik tubuhku yang hampir telanjang melewati lorong dingin. Aku dipaksa duduk terpaku menyaksikan layar dinding raksasa yang menampilkan tayangan video distorsi penyiksaan terhadap para pembangkang. Tubuhku gemetaran hebat, air mata ketakutan menetes deras.',
-        'Namun, di tengah siksaan mental itu, pandanganku mendadak menangkap sosok di balkon atas aula: Lisa berdiri mematung di sana dengan gaun sutra tipis, menatap lurus dengan mata kosong bak boneka tanpa jiwa. Sebelum aku sempat berteriak memanggil namanya, sebuah hantaman tumpul mendarat di tengkukku, melempar jiwaku kembali ke dalam kegelapan dingin.'
+        'Namun, di tengah siksaan mental itu, pandanganku mendadak menangkap sosok di balkon atas aula: Lisa berdiri mematung di sana dengan lingerie yang terlihat begitu cantik, menatap lurus dengan mata kosong bak boneka tanpa jiwa. Sebelum aku sempat berteriak memanggil namanya, sebuah hantaman tumpul mendarat di tengkukku, melempar jiwaku kembali ke dalam kegelapan dingin.'
       ],
       choices: [
         {
@@ -245,7 +245,7 @@ export const labirinSekteStory: Story = {
         'Sebagai seorang Primordial yang baru diangkat, aku dipindahkan dari kamar tawanan biasa ke Sayap Kehormatan. Kamar baruku sangat luar biasa: dinding berlapis kain beludru merah, ranjang berkanopi yang megah, serta kamar mandi pribadi berlantai marmer dengan fasilitas serba mewah.',
         'Amanda masuk ke kamar dengan membawa wewangian khusus. Wajahnya menunjukkan campuran antara lega dan cemas yang mendalam.',
         '"Kamu berhasil, Clara," bisik Amanda sambil mengoleskan minyak beraroma mawar ke bahuku. "Sebagai Primordial, kamu tidak lagi dikurung. Kamu memiliki kebebasan bergerak di area utama mansion, dan yang paling penting: Adrian telah menantikan dirimu di kamar pribadinya malam ini. Ini adalah satu-satunya kesempatanmu untuk mencari patung Eros dan mengambil kunci itu."',
-        'Aku memandangi bayangan diriku di cermin besar. Gaun sutra tipis bertali spageti meluncur di kulitku, memperlihatkan betapa banyaknya perubahan pada diriku hanya dalam beberapa hari. Pikiran paranoid mulai membisikkan ketakutan: bagaimana jika ini semua hanya jebakan Adrian? Namun ingatan akan wajah Lisa yang memucat menguatkan kembali tekadku. Aku harus fokus pada misi pencurian kunci ini, tak peduli berapa harga diri yang harus kubayar.'
+        'Aku memandangi bayangan diriku di cermin besar. Tali tipis lingerie itu meluncur di kulitku, memperlihatkan betapa banyaknya perubahan pada diriku hanya dalam beberapa hari. Pikiran paranoid mulai membisikkan ketakutan: bagaimana jika ini semua hanya jebakan Adrian? Namun ingatan akan wajah Lisa yang memucat menguatkan kembali tekadku. Aku harus fokus pada misi pencurian kunci ini, tak peduli berapa harga diri yang harus kubayar.'
       ],
       choices: [
         {
@@ -260,7 +260,7 @@ export const labirinSekteStory: Story = {
       title: 'Bab 6: Rayuan Maut & Kunci Batu Onyx',
       chapterNumber: 6,
       content: [
-        'Pintu jati tebal kamar pribadi Adrian terbuka lambat. Ruangan itu remang-remang, dihiasi nyala lilin-lilin aroma terapi dan alunan musik lembut. Adrian berdiri di dekat meja anggur, mengenakan jubah sutra yang terbuka di bagian dada. Pria berkuasa itu menatapku saat aku melangkah masuk dengan gaun transparan.',
+        'Pintu jati tebal kamar pribadi Adrian terbuka lambat. Ruangan itu remang-remang, dihiasi nyala lilin-lilin aroma terapi dan alunan musik lembut. Adrian berdiri di dekat meja anggur, mengenakan jubah sutra yang terbuka di bagian dada. Pria berkuasa itu menatapku saat aku melangkah masuk dengan lingerie seksiku.',
         '"Kemari, Primordial-ku," bisiknya dengan suara berat yang bergetar oleh gairah.',
         'Aku melangkah mendekat, membiarkan jemarinya yang hangat merayap menelusuri leher turun ke dadaku. Di bawah intimidasi dan atmosfer yang membakar ini, aku memainkan peran terbaik dalam hidupku. Aku menyalurkan seluruh perlawananku menjadi permainan gairah yang agresif dan memabukkan. Kami bergerak dalam pusaran hasrat yang brutal—aku membiarkannya menikmati tubuhku sepenuhnya, sementara aku terus mendorongnya ke ambang batas kenikmatan agar ia kelelahan.',
         'Ketika puncak kepuasan menghantamnya, Adrian terkulai lelap di ranjang megahnya dengan napas terengah-engah dan mata terpejam rapat.',
@@ -283,7 +283,7 @@ export const labirinSekteStory: Story = {
         'Suara gong raksasa bergema memanggil seluruh penghuni Kuil Penyerahan. Kami semua—para wanita, penjaga, dan jemaat—digiring turun menuju gua bawah tanah yang sangat luas. Udara di sini terasa panas membakar, berbau belerang yang menyengat, dan diterangi oleh kobaran api merah dari sebuah sumur batu raksasa yang menganga di tengah gua.',
         'High Priestess berdiri di tepi sumur api dengan jubah keemasannya. Suaranya menggema menembus dinding batu:',
         '"Untuk mencapai penyucian sejati, kalian harus melepaskan ikatan terakhir dari dunia luar! Lepaskan egomu, lepaskan rasa malumu, serahkan pakaian dan dirimu ke dalam api penyucian Aletheia!"',
-        'Satu per satu wanita maju ke tepi sumur. Aku berdiri gemetar di tepi sumur api. Udara panas menyengat wajahku. Aku melepas gaun tipisku dan melemparkannya ke dalam api, membiarkan minyak suci dioleskan ke kulitku yang telanjang. Suasana gua mendadak berubah menjadi liar saat puluhan jemaat pria merangsek maju diiringi mantra desahan massal yang meruntuhkan sisa-sisa pertahanan mental siapa pun yang mendengarnya.'
+        'Satu per satu wanita maju ke tepi sumur. Aku berdiri gemetar di tepi sumur api. Udara panas menyengat wajahku. Aku melepas lingerie tipisku dan melemparkannya ke dalam api, membiarkan minyak suci dioleskan ke kulitku yang telanjang. Suasana gua mendadak berubah menjadi liar saat puluhan jemaat pria merangsek maju diiringi mantra desahan massal yang meruntuhkan sisa-sisa pertahanan mental siapa pun yang mendengarnya.'
       ],
       choices: [
         {
@@ -319,7 +319,7 @@ export const labirinSekteStory: Story = {
         '"Aku sudah mendapatkan kuncinya, Amanda," bisikku cepat dengan napas memburu. "Sekarang, di mana Lisa? Kita harus pergi malam ini juga!"',
         'Mata Amanda berkaca-kaca. Ia memegang kedua pipiku dengan jemarinya yang gemetar. "Lisa ada di Sayap Timur, Clara. Setiap sore menjelang malam, para Primordial senior dibawa ke Kolam Mandi Marmer untuk melakukan ritual pembersihan diri. Dia ada di sana saat ini."',
         '"Bagus, kita jemput dia sekarang dan langsung menuju pintu terowongan bawah tanah!" seruku sambil menarik tangannya.',
-        'Namun Amanda menggeleng pelan dan melepaskan pegangan tanganku. Senyum tipis yang pahit terukir di bibirnya. "Aku tidak bisa ikut denganmu, Clara. Aku harus tetap tinggal di sini, memakai gaunmu, dan mengalihkan perhatian para penjaga selama mungkin. Pergi, Clara! Selamatkan adikmu dan bawakan bantuan!"'
+        'Namun Amanda menggeleng pelan dan melepaskan pegangan tanganku. Senyum tipis yang pahit terukir di bibirnya. "Aku tidak bisa ikut denganmu, Clara. Aku harus tetap tinggal di sini, dan mengalihkan perhatian para penjaga selama mungkin. Pergi, Clara! Selamatkan adikmu dan bawakan bantuan!"'
       ],
       choices: [
         {
