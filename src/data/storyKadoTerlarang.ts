@@ -6,9 +6,9 @@ export const kadoTerlarangStory: Story = {
   author: 'Erlina S. & Xplora Studio',
   coverImage: 'https://i.ibb.co.com/8gJ2kHs0/Screenshot-20260207-092455.jpg',
   synopsis:
-    'Erlina (19) tinggal bersama ibunya dalam kesepian setelah duka panjang. Ketika ibunya menikah lagi dengan Om Rudi, kehangatan dan ketegangan rahasia terjalin di antara mereka. Di balik badai hujan, kado ulang tahun terlarang, dan pertemuan di rumah kosong, Erlina dihadapkan pada pilihan antara batas moral atau api asmara.',
+    'Erlina (19) tinggal bersama mamanya dalam kesepian setelah duka panjang. Ketika mamanya menikah lagi dengan Om Rudi, kehangatan dan ketegangan rahasia terjalin di antara mereka. Di balik badai hujan, kado ulang tahun terlarang, dan pertemuan di rumah kosong, Erlina dihadapkan pada pilihan antara batas moral atau api asmara.',
   category: 'Romance',
-  ageRating: '18+',
+  ageRating: '21+',
   isInteractive: true,
   totalEndings: 2,
   readCount: 88900,
@@ -24,9 +24,9 @@ export const kadoTerlarangStory: Story = {
       content: [
         'Namaku Erlina. Usiaku kini 19 tahun, masa di mana seharusnya aku sibuk dengan romansa atau tugas kuliah. Namun, takdir berkata lain. Rumah besar ini terasa terlalu sepi dan dingin untuk kami berdua, karena kini hanya aku dan Mama.',
         'Kami bertahan dalam keheningan yang panjang, saling menguatkan dalam duka. Hingga akhirnya, Mama, wanita yang selalu berusaha tegar itu, menemukan sandaran hati yang baru. Senyumnya kembali mekar, namun ada kecemasan aneh yang menjalar di dadaku. Hari ini dia akan datang... Aku pun menarik napas dalam-dalam dan bersiap keluar dari kamar.',
-        'Sore itu, ruang tamu terasa lebih rapi dari biasanya. Mama sibuk menata vas bunga dengan wajah berseri-seri. "Erlina, nanti bersikap sopan ya. Om Rudi ini orang spesial," pesan Mama. Aku hanya mengangguk pelan sambil merapikan rokku, merayapi rasa penasaran di dalam hati tentang sosok pria yang berhasil mencuri hati ibuku setelah sekian lama sendiri.',
+        'Sore itu, ruang tamu terasa lebih rapi dari biasanya. Mama sibuk menata vas bunga dengan wajah berseri-seri. "Erlina, nanti bersikap sopan ya. Om Rudi ini orang spesial," pesan Mama. Aku hanya mengangguk pelan sambil merapikan pakaianku, merayapi rasa penasaran di dalam hati tentang sosok pria yang berhasil mencuri hati ibuku setelah sekian lama sendiri.',
         '"Om Rudi itu rekan bisnis Mama dulu," cerita Mama dengan mata berbinar. "Dia pekerja keras, duda tanpa anak, dan sangat menghargai wanita. Mama merasa beruntung sekali dia mau membuka hati lagi." Mama memegang tanganku hangat. "Mama harap kamu bisa menyukainya juga, Sayang." Mendengar nada bicara Mama yang penuh harap, aku membalasnya dengan ucapan pelan, "Semoga dia memang baik, Ma."',
-        'Tak lama kemudian, bel pintu berbunyi. Mama bergegas membuka pintu. Sosok pria tinggi tegap melangkah masuk dengan penuh percaya diri. "Erlina, perkenalkan ini Om Rudi," ucap Mama bangga. Om Rudi tersenyum, matanya menyipit ramah. Wangi parfum maskulin samar-samar memenuhi ruangan saat ia mendekat. Aku menatapnya penuh kagum sekaligus menunduk malu.',
+        'Tak lama kemudian, bel pintu berbunyi. Mama bergegas membuka pintu. Sosok pria tinggi tegap melangkah masuk dengan penuh percaya diri. "Erlina, perkenalkan ini Om Rudi," ucap Mama bangga. Om Rudi tersenyum, matanya menyipit ramah di wajah yang cukup tampan dan simpatik itu. Wangi parfum maskulin samar-samar memenuhi ruangan saat ia mendekat. Aku menatapnya penuh kagum sekaligus menunduk malu.',
         'Om Rudi mengulurkan tangannya yang besar dan hangat. "Halo Erlina. Mama kamu sering sekali cerita tentang prestasi kamu di sekolah." Suaranya berat dan berwibawa. Saat tangan kami bersentuhan, aku merasakan genggaman yang mantap. "Halo Om, salam kenal," jawabku pelan sambil tersenyum ramah membalas tatapannya yang terasa menembus, seolah menilai namun tetap sopan.',
         'Beberapa hari kemudian, Om Rudi main lagi ke rumah. Ia membawa martabak kesukaan Mama. Suasana rumah sudah mulai terasa lebih cair. "Sebentar ya Mas, aku mandi dulu gerah banget," pamit Mama, meninggalkan aku dan Om Rudi berdua di ruang tengah. Suara air shower mulai terdengar dari kejauhan, menciptakan latar suara yang monoton. Aku memilih untuk tetap menemani Om Rudi di ruang tengah.',
         'Di ruang tengah, Om Rudi melonggarkan dasinya sedikit. Ia tampak lelah pulang kerja, namun tetap mencoba tersenyum padaku. "Kuliah kamu gimana, Erlina? Ada yang ganggu kamu nggak?" tanyanya tiba-tiba, nadanya sedikit protektif. "Lancar kok, Om. Aman," jawabku mencoba mencairkan suasana.',
